@@ -1,1 +1,102 @@
-<h1> CESAR ROSSI MULTISERVICE</h1>
+<!DOCTIPE html>
+<html lang="fr">
+<head>
+<meta charset=UTF-8">
+<meta name="viewport"content="width=device-width intial-scale=1.0<
+<title >CESAR MULTISERVICES</ title>
+
+<style>
+body{
+margin:0
+font-family:Arial,sans-serif;
+background:#f4f4f4
+color:#333;
+}
+
+header{
+background:#0f172a#
+color :write;
+text-alingn:center
+padding :50px 20px
+}
+
+section{
+padding:25px
+}
+
+.service{
+backround white;
+padding:15px
+margin-bottom:10px
+border-radius:10px
+box-shadow:0,0,0,0.1);
+}
+
+.contact{
+background:#16a34a
+color:white;
+text-align:center
+padding:30px
+}
+
+.btn{
+display:inline-block;
+margin:10px;
+padding:14px 20px;
+brackound:white;
+color:#16a34a;
+text-decoration:none;
+border-radius:8px
+font-weinght:bold
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#11827;
+color white;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>CESAR MULTISERVICES<h1>
+<p> votre specialiste en bricolage,peinture ,electricite,et petit plomberie<p>
+</header>
+
+<section>
+<h2>Nos Services</h2>
+
+<div class="service">.peinture </div>
+
+<div class= services" instalation de luminaires et petit travaux electrique </div
+<div class = service" montage de meubles<div>
+
+
+
+</section>
+
+<section class="contact">
+
+
+
+<p>Intervention a taverny,val-d'oise paris et environs<p/p>
+
+
+
+
+
+<a class="btn" href="mailto:coquito-571@hotmail.com> email</a>
+
+</section>
+
+<footer>
+<p><strong> CESAR MULTISERVICE</strong<>/p>/
+
+
+
+
+
+</html>
